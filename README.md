@@ -124,7 +124,7 @@ AI_Study_Companion/
 Clone the repository
 
 ```bash
-git clone https://github.com/pranshu-singlaAI-Study-Companion-and-Quiz-Generation.git
+git clone https://github.com/pranshu-singla/AI-Study-Companion-and-Quiz-Generation.git
 
 cd AI-Study-Companion-and-Quiz-Generation
 ```
