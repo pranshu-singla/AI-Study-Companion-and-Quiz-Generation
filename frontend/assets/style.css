@@ -1,0 +1,57 @@
+/* ---------- Main Background ---------- */
+.stApp {
+    background-color: #0F172A;
+    color: white;
+}
+
+/* ---------- Sidebar ---------- */
+section[data-testid="stSidebar"] {
+    background-color: #111827;
+    border-right: 1px solid #374151;
+}
+
+/* ---------- Metric Cards ---------- */
+.metric-card {
+    background: #1E293B;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    border-color: #3B82F6;
+}
+
+/* ---------- Hero Card ---------- */
+.hero-card {
+    background: linear-gradient(135deg,#2563EB,#1D4ED8);
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+    margin-bottom:20px;
+}
+
+/* ---------- Buttons ---------- */
+.stButton > button {
+    width:100%;
+    border-radius:12px;
+    background:#2563EB;
+    color:white;
+    border:none;
+    font-weight:bold;
+    padding:12px;
+}
+
+.stButton > button:hover {
+    background:#1D4ED8;
+}
+
+/* ---------- Upload Box ---------- */
+[data-testid="stFileUploader"] {
+    border-radius:15px;
+    border:2px dashed #3B82F6;
+    padding:20px;
+}
